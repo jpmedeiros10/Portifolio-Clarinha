@@ -1,0 +1,101 @@
+* {
+    font-family: "Raleway", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.div-icons {
+    display: inline-flex;
+    gap: 30px;
+    font-size: 20px;
+    color: #fff;
+    margin-right: 300px;
+
+}
+
+.div-input {
+    display: inline-flex;
+    margin-left: 300px;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(109, 25, 187);
+    padding: 40px;
+}
+
+.div-links {
+    /*fazer com que fique embaixodo h1*/
+    display: flex;
+    justify-content: center;
+    margin-top: 22px;
+    font-size: 20px;
+    gap: 25px;
+    font-weight: 400;
+    color: #fff
+}
+
+input {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 0.5rem;
+    display: flex;
+    align-items: center;
+    border-radius: 1.5rem;
+    padding: 0.5rem 2.5rem;
+    font-size: 15px;
+    background: transparent;
+}
+
+
+h1 {
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.div-input a {
+    color: #fff;
+    font-size: 20px;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.btn-trabalhe {
+    background-color: #fff;
+    border: none;
+    padding: 25px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.div-texto {
+    text-align: center;
+    background-color: rgb(109, 25, 187);
+    padding: 90px 130px 40px 0;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    color: #fff;
+}
+
+h3 {
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+    color: #fff;
+    margin-top: 20px;
+    line-height: 100px;
+    letter-spacing: 1px;
+}
